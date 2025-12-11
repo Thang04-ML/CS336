@@ -1,0 +1,7 @@
+streamlit
+torch
+open-clip-torch
+pymilvus
+Pillow
+numpy
+google-cloud-translate==3.12.1

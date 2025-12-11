@@ -1,0 +1,9 @@
+streamlit
+torch
+open-clip-torch
+pymilvus
+pillow
+pandas
+googletrans==4.0.0-rc1
+paddleocr
+opencv-python

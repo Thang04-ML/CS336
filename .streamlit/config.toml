@@ -1,0 +1,7 @@
+[server]
+# Exclude torch from file watching to prevent compatibility issues
+fileWatcherType = "none"
+
+[runner]
+# Automatically rerun on file changes
+fastReruns = true
